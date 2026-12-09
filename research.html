@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Research — Zephylin Dusengimana</title>
-  <meta name="description" content="Research experience and interests of Zephylin Dusengimana in AI, computer vision, NLP, and machine learning.">
+  <meta name="description" content="Research of Zephylin Dusengimana, incoming Ph.D. student at Kennesaw State University: NLP, trustworthy large language models, LLM evaluation, and AI in education.">
 
   <!-- Canonical URL -->
   <link rel="canonical" href="https://zephylin.github.io/research.html">
@@ -17,7 +17,11 @@
     "name": "Zephylin Dusengimana",
     "url": "https://zephylin.github.io/",
     "image": "https://zephylin.github.io/assets/images/my-avatar.JPG",
-    "jobTitle": "AI Software Engineer",
+    "jobTitle": "Incoming Ph.D. Student in Computer Science",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Kennesaw State University"
+    },
     "email": "mailto:dzephylin@gmail.com",
     "alumniOf": {
       "@type": "CollegeOrUniversity",
@@ -44,8 +48,12 @@
       <h1 class="section-title">Research</h1>
       <p class="research-profile-statement">
         My research centers on natural language processing and large language model systems for
-        high-stakes domains such as healthcare and education, with a focus on making these systems
-        <strong>grounded, evaluable, and trustworthy</strong>.
+        high-stakes domains such as education, healthcare, and security, with a focus on making these systems
+        <strong>grounded, evaluable, and trustworthy</strong>. Starting in Spring 2027, I will pursue
+        this work as a Ph.D. student and Graduate Research Assistant in the
+        <a href="https://yesnlp.us/" target="_blank" rel="noopener noreferrer">Cognition and Learning Design Lab (YesNLP)</a>
+        at Kennesaw State University, working with
+        <a href="https://jiho.us/" target="_blank" rel="noopener noreferrer">Dr. Jiho Noh</a>.
       </p>
 
       <!-- Research Interests -->
@@ -54,12 +62,14 @@
         <div class="research-interests">
           <span class="research-interest-tag">Natural Language Processing</span>
           <span class="research-interest-tag">Large Language Models</span>
-          <span class="research-interest-tag">Trustworthy AI</span>
+          <span class="research-interest-tag">AI in Education</span>
+          <span class="research-interest-tag">LLMs for Personalized Learning</span>
+          <span class="research-interest-tag">Trustworthy &amp; Interpretable AI</span>
           <span class="research-interest-tag">LLM Evaluation (LLM-as-Judge)</span>
           <span class="research-interest-tag">Retrieval-Augmented Generation</span>
-          <span class="research-interest-tag">Hallucination &amp; Faithfulness</span>
+          <span class="research-interest-tag">Hallucination &amp; Grounding</span>
+          <span class="research-interest-tag">Conversational Agents</span>
           <span class="research-interest-tag">AI for Healthcare</span>
-          <span class="research-interest-tag">AI for Education</span>
           <span class="research-interest-tag">Human-Centered AI</span>
         </div>
       </section>
@@ -98,21 +108,52 @@
           </div>
         </div>
 
-        <!-- Paper 2: Yin-AI — multimodal agent evaluation (co-author) -->
-        <!-- TODO: confirm exact author list / order and any preprint link before publishing. -->
+        <!-- Paper 2: Securina — grounded LLM assistant for ransomware investigation (second author) -->
         <div class="publication-item">
           <div class="pub-header">
-            <h3>Yin-AI: A Multimodal Conversational Agent with Voice, Memory, and Document Generation</h3>
+            <h3>Securina: A Local Sensor-Responder and a Grounded Language-Model Assistant for Ransomware Investigation and Response</h3>
             <span class="pub-status pub-status--prep">In Preparation</span>
           </div>
-          <p class="pub-authors">Collaborative work &middot; Zephylin Dusengimana (<strong>co-author</strong>)</p>
+          <p class="pub-authors">Shema Nkindi Giscard, <strong>Zephylin Dusengimana</strong>, Mohammed A. Al-Absi</p>
+          <p class="pub-venue">AI for digital forensics &middot; targeting a peer-reviewed venue</p>
+          <p class="pub-abstract">
+            Can a large language model support ransomware investigation, and can its answers be trusted?
+            Securina pairs a local agent that detects ransomware-like file activity and automatically
+            notifies, contains, and backs up, recording each step in a hash-chained audit log, with an
+            investigation console in which an LLM answers forensic questions only from the incident's own
+            log lines and cites the lines it used. The study measures how quickly automated response
+            limits data loss, and whether grounding the model in incident logs prevents invented answers.
+            Grounding removed invented facts in our tests, but some grounded answers declined or left out
+            details, so an investigator still has to check what the assistant omits.
+          </p>
+          <div class="pub-tags">
+            <span class="pub-tag">Grounding</span>
+            <span class="pub-tag">Hallucination</span>
+            <span class="pub-tag">LLM-as-Judge</span>
+            <span class="pub-tag">Digital Forensics</span>
+          </div>
+          <div class="pub-links">
+            <a href="https://github.com/shemaiscard/Securina-analytical-system" target="_blank" rel="noopener noreferrer">Code ↗</a>
+          </div>
+        </div>
+
+        <!-- Paper 3: Yin-AI — multimodal agent on free-tier APIs (second author) -->
+        <div class="publication-item">
+          <div class="pub-header">
+            <h3>Yin-AI: A Multimodal Conversational Agent on Free-Tier LLM APIs</h3>
+            <span class="pub-status pub-status--prep">In Preparation</span>
+          </div>
+          <p class="pub-authors">Shema Nkindi Giscard, <strong>Zephylin Dusengimana</strong>, Mohammed A. Al-Absi</p>
           <p class="pub-venue">Multimodal conversational AI &middot; targeting a peer-reviewed venue</p>
           <p class="pub-abstract">
-            Yin-AI is a multimodal conversational agent that unifies voice input, file-context reasoning,
-            persistent cross-session memory, and structured document generation. My contribution centers
-            on <strong>evaluation</strong>: designing and analyzing how the agent is scored, focusing on
-            response quality measured against human ratings and voice-recognition accuracy across
-            different speakers and noise conditions.
+            Yin-AI combines voice input and read-aloud, file context, chat memory without an account,
+            document export, and image generation in one browser application running on free tiers of
+            commercial model APIs, with a fallback chain across providers. The study evaluates each
+            capability with human ratings and scripted browser trials, and shows that on free tiers,
+            daily quotas and model routers silently decide which model answers, so an application must
+            check its replies, not only receive them. My contribution centers on <strong>evaluation</strong>:
+            answer quality against human ratings and speech-recognition accuracy across speakers and
+            noise conditions.
           </p>
           <div class="pub-tags">
             <span class="pub-tag">Multimodal AI</span>
@@ -122,6 +163,7 @@
           </div>
           <div class="pub-links">
             <a href="https://giscard-ai.netlify.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+            <a href="https://github.com/shemaiscard/giscard-ai" target="_blank" rel="noopener noreferrer">Code ↗</a>
           </div>
         </div>
       </section>
@@ -130,6 +172,16 @@
       <section class="section">
         <h2 class="section-title">Research Experience</h2>
         <div class="timeline">
+          <div class="timeline-item">
+            <p class="timeline-date">Starting Spring 2027</p>
+            <h3 class="timeline-title">Graduate Research Assistant (Incoming)</h3>
+            <p class="timeline-company"><a href="https://yesnlp.us/" target="_blank" rel="noopener noreferrer">Cognition and Learning Design Lab (YesNLP)</a> — Kennesaw State University, GA</p>
+            <div class="timeline-description">
+              <ul>
+                <li>Ph.D. research with <a href="https://jiho.us/" target="_blank" rel="noopener noreferrer">Dr. Jiho Noh</a> at the intersection of natural language processing, large language models, and AI in education</li>
+              </ul>
+            </div>
+          </div>
           <div class="timeline-item">
             <p class="timeline-date">Jan 2026 — Present</p>
             <h3 class="timeline-title">Applied Research — LLM Evaluation &amp; Reliability</h3>

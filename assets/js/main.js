@@ -188,7 +188,7 @@ function initTypedRole() {
   const el = document.getElementById('typed-role');
   if (!el) return;
 
-  const roles = ['AI Software Engineer', 'Researcher', 'ML Engineer', 'Mathematics Enthusiast'];
+  const roles = ['Incoming Ph.D. Student', 'NLP Researcher', 'AI Software Engineer', 'Mathematics Enthusiast'];
   const typeSpeed = 80;
   const deleteSpeed = 40;
   const pauseAfterType = 1800;

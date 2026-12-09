@@ -1,6 +1,6 @@
 # Zephylin Dusengimana — Portfolio
 
-Personal portfolio website showcasing my work in software development, AI/ML engineering, and research.
+Personal academic portfolio: incoming Ph.D. student in Computer Science at Kennesaw State University (Spring 2027), with research in NLP, large language models, and AI in education, plus prior industry work in AI engineering.
 
 ## Pages
 
